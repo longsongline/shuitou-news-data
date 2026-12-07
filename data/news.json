@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 12:11",
+  "updatedAt": "2026-12-07 12:26",
   "report": [
     {
       "source": "平阳新闻网",
@@ -19,7 +19,7 @@
     {
       "source": "温州网",
       "ok": true,
-      "count": 58
+      "count": 60
     }
   ],
   "items": [
@@ -739,23 +739,65 @@
       ]
     },
     {
+      "id": "ba817e2f75bc",
+      "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣",
+      "url": "http://www.wzpy.cn/system/2026/12/07/015627487.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "c2a08ce0b668",
+      "title": "习言道｜把人民满意不满意作为检验艺术的最高标准",
+      "url": "http://www.wzpy.cn/system/2026/12/07/015627497.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "b9a58cb63baf",
+      "title": "【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章",
+      "url": "http://www.wzpy.cn/system/2026/12/07/015627504.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "bf509c8ee163",
+      "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627386.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "393a06c20869",
+      "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627390.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "dac3efd8e00d",
+      "title": "良法善治｜从张居正“法之必行”看总书记用典考量",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627314.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "e2c0cc4964a8",
+      "title": "学习·故事丨怎样写出好报道？习近平强调“深入”",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627316.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
+      "id": "b6cea1b83888",
+      "title": "【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627319.shtml",
+      "date": "",
+      "source": "平阳新闻网"
+    },
+    {
       "id": "b484d2c42de9",
       "title": "开局之年看规划落实进度条 | 新质生产力加速发展",
       "url": "http://www.wzpy.cn/system/2026/12/06/015627175.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "31bb0a068da3",
-      "title": "学习手记｜维护宪法权威弘扬宪法精神",
-      "url": "http://www.wzpy.cn/system/2026/12/06/015627177.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "332e42faa886",
-      "title": "习言道｜推动建设更高水平的社会主义法治国家",
-      "url": "http://www.wzpy.cn/system/2026/12/06/015627179.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
@@ -802,86 +844,44 @@
       "source": "平阳新闻网"
     },
     {
-      "id": "1e4a75d08a22",
-      "title": "学而时习之｜加强宪法实施和监督",
-      "url": "http://www.wzpy.cn/system/2026/12/05/015626982.shtml",
+      "id": "b79a9611353c",
+      "title": "临近年底，浙江把话筒递给了离市场最近的人",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627206.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
     {
-      "id": "0770f562630d",
-      "title": "泡桐树下｜总书记常念的县委书记",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626925.shtml",
+      "id": "64b54b166e43",
+      "title": "浙江这份五年规划，从一个午觉说起",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627211.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
     {
-      "id": "6207cd5f71ec",
-      "title": "良法善治丨宪法至上 重温总书记的重要论述",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626930.shtml",
+      "id": "7ed13ae0b035",
+      "title": "浙江艺术闪耀深圳APEC：求同、寄情、致远",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627218.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
     {
-      "id": "e3eaaece9b6e",
-      "title": "王浩在杭州调研企业创新发展并召开企业家座谈会",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626641.shtml",
+      "id": "f59806500a47",
+      "title": "中国蓝观察丨机器人加速“洗牌”：潮水退去 谁能突围",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627222.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
     {
-      "id": "49abb3a8311c",
-      "title": "刘捷在浙江工业大学宣讲党的二十届五中全会精神及省委十五届十次全会精神",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626659.shtml",
+      "id": "94a627678705",
+      "title": "一碗竹筷、一座小镇、两代骑手 平凡微光，闪耀浙江大地",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627239.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
     {
-      "id": "974662cc6194",
-      "title": "擦亮全球人工智能的“杭州辨识度”",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626661.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "ea3da4d72312",
-      "title": "解码浙江丨全国刚破1.2万亿，浙江正朝自己的1.2万亿跑",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626668.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "28e31a445589",
-      "title": "AI接管实验室，浙江拼了",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626678.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "cdfe3e4460b0",
-      "title": "接住了AI浪潮的县",
-      "url": "http://www.wzpy.cn/system/2026/12/04/015626691.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "5f91fdb09f16",
-      "title": "浙江省人民政府 中国工程院合作委员会会议在杭召开 张玉卓刘捷讲话",
-      "url": "http://www.wzpy.cn/system/2026/12/03/015626247.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "a8c97dc179d5",
-      "title": "2026“一带一路”金枢纽暨“创新浙江·浙中出海” 网络国际传播活动举行！",
-      "url": "http://www.wzpy.cn/system/2026/12/03/015626252.shtml",
-      "date": "",
-      "source": "平阳新闻网"
-    },
-    {
-      "id": "1447feaa5e5f",
-      "title": "横店NPC出圈、AI剧组开工……“金枢纽”之约讲述浙中出海新故事",
-      "url": "http://www.wzpy.cn/system/2026/12/03/015626261.shtml",
+      "id": "35a55e814e77",
+      "title": "第41个国际志愿者日 浙江各地这样“暖”起来",
+      "url": "http://www.wzpy.cn/system/2026/12/06/015627241.shtml",
       "date": "",
       "source": "平阳新闻网"
     },
